@@ -38,7 +38,7 @@ public class LinkedListImpl<E> implements LinkedList<E> {
             return;
         }
         if (index == size) {
-            addLast(element); // реализуешь позже
+            addLast(element);
             return;
         }
         Node<E> temp;
